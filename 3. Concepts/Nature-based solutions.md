@@ -1,11 +1,22 @@
 ---
 type: approach
-tags: [entry, approach]
-short: "Actions that protect, restore or sustainably manage ecosystems to address a societal challenge, such as climate change or disasters, with benefits for people and biodiversity."
-aliases: [NbS]
-fields: [natural resource management, sustainable agriculture]
-related: ["[[Ecosystem services]]", "[[Biodiversity]]", "[[Agroforestry]]", "[[Climate change adaptation]]", "[[Landscape approach]]"]
-scope: focused
+tags:
+  - entry
+  - approach
+short: Actions that protect, restore or sustainably manage ecosystems to address a societal challenge, such as climate change or disasters, with benefits for people and biodiversity.
+aliases:
+  - NbS
+fields:
+  - natural resource management
+  - sustainable agriculture
+related:
+  - "[[Ecosystem services]]"
+  - "[[Biodiversity]]"
+  - "[[Agroforestry]]"
+  - "[[Climate change adaptation]]"
+  - "[[Landscape approach]]"
+  - "[[Ecosystem-based adaptation]]"
+scope:
 tier: compact
 status: draft
 created: 2026-11-19

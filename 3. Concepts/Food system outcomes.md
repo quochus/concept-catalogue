@@ -25,6 +25,8 @@ The meaning widened as new communities took up the term. Nutrition and public he
 
 The core definition today is broad. Stefanovic et al. (2020, PDF p. 1) describe outcomes as those that *"represent the results, or consequences, of the food system activities"*. Most frameworks group them into three or four domains: food and nutrition security and health; economic outcomes such as incomes and jobs; social outcomes such as equity and inclusion; and environmental outcomes such as emissions, biodiversity, water and soil. Béné et al. (2020, PDF p. 3) found that *"four dimensions of sustainability are generally acknowledged in the literature"*: environment, economic, social, and food security and nutrition. Outcomes are linked to [[Food system activities]] and [[Food system drivers]], and they feed back to drivers.
 
+FAO frames outcomes in sustainability terms. A sustainable food system must perform on three dimensions: it *"is profitable throughout (economic sustainability)"*, *"has broad-based benefits for society (social sustainability)"* and has *"a positive or neutral impact on the natural environment"* (FAO, 2018). FAO's recent flagship reports express negative outcomes as hidden costs, split into health, environmental and social costs. In every type of agrifood system except protracted crisis, *"health hidden costs due to dietary risks linked to NCDs are the largest contributor"* (Arslan et al., 2024, p. 9), while traditional and protracted crisis systems *"contribute the majority of quantified social hidden costs globally"* (p. 9). This turns outcomes into money values that can be compared across countries and set against public spending.
+
 Definitions diverge in three ways. First, the term is loosely used: Hasnain and Hill (2025, p. 244) report that the term outcomes *"within food systems literature is rarely explicitly defined"*, and that it is often replaced by impacts, performance or dimensions. Second, frameworks give different weight to domains: in the HLPE framework, nutrition and health are outcomes and the rest appear as impacts. Third, outcomes are not neutral facts. Ericksen (2008, p. 238) notes that key processes can be identified *"although these outcomes may be contested"*, and that *"outcomes may be indirect or unintentional"* (p. 238). What counts as a good outcome depends on values, which is why [[Sustainable food systems]] remains a debated term.
 
 The concept should be separated from its neighbours. Outcomes are not activities (what actors do) or drivers (forces acting on the system), although income or environmental change can be both an outcome and a driver. Outcomes are also not the same as [[Food security]], which is one outcome among several. And outcomes differ from system properties such as resilience or sustainability, which describe how outcomes hold up over time and under shocks (see [[Food system resilience]]).
@@ -34,10 +36,21 @@ The concept should be separated from its neighbours. Outcomes are not activities
 ## Features
 
 **Components**
-- Food and nutrition security, including availability, access, utilisation and stability, and diet quality (Ingram, 2011, p. 420; HLPE, 2017, p. 11).
-- Health outcomes, from undernutrition and micronutrient deficiencies to obesity and diet-related disease (HLPE, 2017, p. 54).
-- Economic and social outcomes: incomes, jobs, equity and inclusion of smallholders, workers and women (Stefanovic et al., 2020, PDF p. 2).
-- Environmental outcomes: emissions, land and water use, biodiversity and pollution (Rosenzweig et al., 2020, p. 94).
+- Frameworks group outcomes differently:
+  - *Ericksen (2008, p. 240):* food security; environmental security and natural capital; social welfare.
+  - *Ingram (2011, p. 420; Fig. 1, p. 421):* food security in three components, *"each of which comprises three elements"* (p. 420): availability (production, distribution, exchange), access (affordability, allocation, preference) and utilisation (nutritional value, social value, food safety). Beside these sit social welfare (income, employment, wealth, social, political and human capital) and environmental welfare (ecosystem stocks and flows, ecosystem services, access to natural capital).
+  - *HLPE (2017, p. 11, p. 54):* diets as the link to nutrition and health outcomes (undernutrition, micronutrient deficiencies, overweight and obesity, diet-related disease), with social, economic and environmental impacts.
+  - *FAO (2018):* economic, social and environmental sustainability.
+  - *Béné et al. (2020, PDF p. 3):* environment, economic, social, and food security and nutrition.
+  - *FAO hidden costs (Arslan et al., 2024, p. 9):* health, environmental and social costs.
+- The list used in this catalogue *(Claude's synthesis of the frameworks above)*:
+  1. **Food and nutrition security**: availability, access, utilisation and stability (Ingram, 2011, p. 420).
+  2. **Diets and health**: diet quality, undernutrition, micronutrient deficiencies, obesity and diet-related disease (HLPE, 2017, p. 54).
+  3. **Food safety**: contamination and foodborne disease, an element of utilisation (Ingram, 2011, p. 420).
+  4. **Livelihoods and economy**: incomes, jobs, profits and value added (FAO, 2018).
+  5. **Equity and inclusion**: who gains and who is left out, including smallholders, women, workers and the urban poor (Stefanovic et al., 2020, PDF p. 2).
+  6. **Environment**: greenhouse gas emissions, land and water use, biodiversity, soils and pollution (Rosenzweig et al., 2020, p. 94).
+  7. **Resilience over time**: whether these outcomes hold under shocks (see [[Food system resilience]]).
 
 **Mechanisms**
 - Outcomes arise from activities shaped by drivers, so the same activity can produce several outcomes at once (Ingram, 2011, p. 420).
@@ -63,6 +76,15 @@ The concept should be separated from its neighbours. Outcomes are not activities
 - *Unresolved:* how to weigh outcomes for different groups against each other, and how to link changes in outcomes to specific activities or drivers.
 
 ## Implications
+
+**How the concept is used.**
+- **Monitoring and benchmarking.** Dashboards track outcome indicators by domain and country (Fanzo et al., 2020, p. 243).
+- **Scoring sustainability.** Composite indices combine outcomes across dimensions to compare countries (Béné et al., 2020, PDF p. 3).
+- **Valuing hidden costs.** FAO puts money values on health, environmental and social outcomes and compares them by type of agrifood system (Arslan et al., 2024, p. 9).
+- **Setting targets.** The EAT–Lancet Commission sets limits that outcomes must stay within (Willett et al., 2019, PDF p. 1).
+- **Evaluating interventions.** Impact evaluations measure the outcomes of single interventions, mostly with randomised designs (Moore et al., 2021, p. iii).
+- **Measuring value chain performance.** FAO assesses chains by *"the economic, social and environmental outcomes it actually delivers"* (Neven, 2014, p. 22).
+- **Making trade-offs explicit.** Because trade-offs between dimensions are unavoidable (Béné et al., 2019, p. 116), outcome lists are used in planning to show who gains and who loses from a choice.
 
 Stefanovic et al. (2020, PDF p. 2) carried out a systematic review of the outcome literature; *"six broader discourses were identified"*, from food and nutrition security and global environmental change to sustainability, performance, resilience and transformation. Most of this literature *"considers FNS as a primary FS outcome"* (PDF p. 2), while social and economic outcomes are less often measured. The cases below show how outcomes are assessed in practice.
 
@@ -96,15 +118,18 @@ LIST FROM [[]] AND "4. Discuss" SORT file.name DESC
 ```
 
 ## Key sources
+- Arslan, A., Cattaneo, A., Benitez Humanes, M., McMenomy, T., Ranuzzi, E., & Sadiddin, A. (2024). *A typology for agrifood systems* (Background paper for The State of Food and Agriculture 2024). FAO. https://doi.org/10.4060/cd2991en — recent · institutional — [Zotero](zotero://select/library/items/CZMSD3ZG)
 - Béné, C., Fanzo, J., Prager, S. D., Achicanoy, H. A., Mapes, B. R., Toro, P. A., & Cedrez, C. B. (2020). Global drivers of food system (un)sustainability: A multi-country correlation analysis. *PLOS ONE, 15*(4), e0231071. https://doi.org/10.1371/journal.pone.0231071 — highly cited · case — [Zotero](zotero://select/library/items/BNICXBF4)
 - Béné, C., Oosterveer, P., Lamotte, L., Brouwer, I. D., de Haan, S., Prager, S. D., Talsma, E. F., & Khoury, C. K. (2019). When food systems meet sustainability – Current narratives and implications for actions. *World Development, 113*, 116–130. https://doi.org/10.1016/j.worlddev.2018.08.011 — highly cited · review — [Zotero](zotero://select/library/items/Q4ATQS63)
 - Ericksen, P. J. (2008). Conceptualizing food systems for global environmental change research. *Global Environmental Change, 18*(1), 234–245. https://doi.org/10.1016/j.gloenvcha.2007.09.002 — seminal · highly cited — [Zotero](zotero://select/library/items/KRPQBDAL)
 - Fanzo, J., Haddad, L., McLaren, R., Marshall, Q., Davis, C., Herforth, A., Jones, A., Beal, T., Tschirley, D., Bellows, A., Miachon, L., Gu, Y., Bloem, M., & Kapuria, A. (2020). The Food Systems Dashboard is a new tool to inform better food policy. *Nature Food, 1*(5), 243–246. https://doi.org/10.1038/s43016-020-0077-y — institutional — [Zotero](zotero://select/library/items/CMEK3MPF)
+- FAO. (2018). *Sustainable food systems: Concept and framework*. Food and Agriculture Organization of the United Nations. http://www.fao.org/3/ca2079en/CA2079EN.pdf — institutional — [Zotero](zotero://select/library/items/75LREXFU)
 - Hasnain, S., & Hill, G. (2025). A case for clarity: Defining food system drivers, outcomes, and feedbacks. *International Journal of Sociology of Agriculture and Food, 31*(1), 235–253. https://doi.org/10.48416/ijsaf.v31i1.662 — recent · review · distinct perspective — [Zotero](zotero://select/library/items/52ZPNIXA)
 - HLPE. (2017). *Nutrition and food systems: A report by the High Level Panel of Experts on Food Security and Nutrition of the Committee on World Food Security* (HLPE Report 12). High Level Panel of Experts on Food Security and Nutrition. https://openknowledge.fao.org/items/39441a97-3237-46d3-91d9-ed1d13130420 — institutional · highly cited — [Zotero](zotero://select/library/items/53NY8YKX)
 - Huynh, T. T. T., Pham, T. M. H., Duong, T. T., Hernandez, R., Trinh, T. H., Nguyen, M. T., Do, T. P. H., Even, B., Lundy, M., Swaans, K., Raneri, J., Hoang, T. K., Hendriks, A., Abbink, H., Nguyen, T. K., Ha, H. T., & de Haan, S. (2021). *Food systems profile along a rural–urban transect in North Viet Nam*. CGIAR. https://cgspace.cgiar.org/handle/10568/113417 — Viet Nam/ASEAN · case — [Zotero](zotero://select/library/items/XLW5FTH4)
 - Ingram, J. (2011). A food systems approach to researching food security and its interactions with global environmental change. *Food Security, 3*(4), 417–431. https://doi.org/10.1007/s12571-011-0149-9 — seminal · highly cited — [Zotero](zotero://select/library/items/D737RF6R)
 - Moore, N., Lane, C., Storhaug, I., Franich, A., Rolker, H., Furgeson, J., Sparling, T., & Snilstveit, B. (2021). *The effects of food systems interventions on food security and nutrition outcomes in low- and middle-income countries* (3ie Evidence Gap Map Report 16). International Initiative for Impact Evaluation (3ie). https://doi.org/10.23846/EGM016 — review — [Zotero](zotero://select/library/items/G5SVQFND)
+- Neven, D. (2014). *Developing sustainable food value chains: Guiding principles*. FAO. — institutional — [Zotero](zotero://select/library/items/LDJ37SV2)
 - Rosenzweig, C., Mbow, C., Barioni, L. G., Benton, T. G., Herrero, M., Krishnapillai, M., Liwenga, E. T., Pradhan, P., Rivera-Ferre, M. G., Sapkota, T., Tubiello, F. N., Xu, Y., Mencos Contreras, E., & Portugal-Pereira, J. (2020). Climate change responses benefit from a global food system approach. *Nature Food, 1*(2), 94–97. https://doi.org/10.1038/s43016-020-0031-z — highly cited — [Zotero](zotero://select/library/items/X3KQ2KJ2)
 - Stefanovic, L., Freytag-Leyer, B., & Kahl, J. (2020). Food system outcomes: An overview and the contribution to food systems transformation. *Frontiers in Sustainable Food Systems, 4*, 546167. https://doi.org/10.3389/fsufs.2020.546167 — review — [Zotero](zotero://select/library/items/XDVZJ5E6)
 - Termeer, E., van Berkum, S., Dijkxhoorn, Y., & de Steenhuijsen Piters, B. (2024). Unpacking the informal midstream: How the informal economy could contribute to enhanced food system outcomes. *Current Opinion in Environmental Sustainability, 68*, 101433. https://doi.org/10.1016/j.cosust.2024.101433 — recent · distinct perspective — [Zotero](zotero://select/library/items/B6QGBEST)
@@ -135,3 +160,10 @@ LIST FROM [[]] AND "4. Discuss" SORT file.name DESC
 | E20 | Targets were set for six Earth system processes | Implications | Willett et al. (2019) | *"established for six key Earth system processes"* | PDF p. 1 | [open](zotero://open-pdf/library/items/VEGVXE55?page=1) |
 | E21 | Three quarters of evaluations used randomised designs | Features | Moore et al. (2021) | *"Roughly three quarters of impact evaluations implemented randomised designs"* | p. iii | [open](zotero://open-pdf/library/items/354Z9P5N?page=6) |
 | E22 | Activities and outcomes also drive environmental change | Features | Ericksen (2008) | *"activities and outcomes are also drivers of global environmental change"* | p. 235 | [open](zotero://open-pdf/library/items/VWBD5I6U?page=2) |
+| E23 | An SFS is profitable throughout | Definitions | FAO (2018) | *"is profitable throughout (economic sustainability)"* | (locator not verified) | [select](zotero://select/library/items/75LREXFU) |
+| E24 | An SFS has broad-based benefits for society | Definitions | FAO (2018) | *"has broad-based benefits for society (social sustainability)"* | (locator not verified) | [select](zotero://select/library/items/75LREXFU) |
+| E25 | An SFS has a positive or neutral environmental impact | Definitions | FAO (2018) | *"a positive or neutral impact on the natural environment"* | (locator not verified) | [select](zotero://select/library/items/75LREXFU) |
+| E26 | NCD-related health costs are the largest hidden cost in most system types | Definitions | Arslan et al. (2024) | *"Health hidden costs due to dietary risks linked to NCDs are the largest contributor"* | p. 9 | [open](zotero://open-pdf/library/items/SLFYMZ3V?page=17) |
+| E27 | Traditional and crisis systems carry most social hidden costs | Definitions | Arslan et al. (2024) | *"contribute the majority of quantified social hidden costs globally"* | p. 9 | [open](zotero://open-pdf/library/items/SLFYMZ3V?page=17) |
+| E28 | Each food security component has three elements | Features | Ingram (2011) | *"each of which comprises three elements"* | p. 420 | [open](zotero://open-pdf/library/items/AD58WMMN?page=4) |
+| E29 | FAO assesses chains by the outcomes they deliver | Implications | Neven (2014) | *"in terms of the economic, social and environmental outcomes it actually delivers"* | p. 22 | [open](zotero://open-pdf/library/items/QZ3UXMS6?page=35) |

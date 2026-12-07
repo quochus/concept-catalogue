@@ -1,10 +1,28 @@
 ---
-type: concept
-tags: [entry, concept]
-short: "The simultaneous presence, in one country or place, of different food systems (traditional, informal, modern, alternative or hybrid) that compete, interact and depend on each other over long periods."
-aliases: [coexistence of food systems, co-existing food systems, parallel food systems, plural food systems, hybrid food systems]
-fields: [food systems, sustainability transitions, value chains and markets]
-related: ["[[Food system typology]]", "[[Food system transitions]]", "[[Missing middle]]", "[[Informal food sector]]", "[[Supermarket revolution]]", "[[Traditional markets]]", "[[Socio-technical regime]]", "[[Niche]]"]
+type: topic
+tags:
+  - entry
+  - topic
+short: The simultaneous presence, in one country or place, of different food systems (traditional, informal, modern, alternative or hybrid) that compete, interact and depend on each other over long periods.
+aliases:
+  - coexistence of food systems
+  - co-existing food systems
+  - parallel food systems
+  - plural food systems
+  - hybrid food systems
+fields:
+  - food systems
+  - sustainability transitions
+  - value chains and markets
+related:
+  - "[[Food system typology]]"
+  - "[[Food system transitions]]"
+  - "[[Missing middle]]"
+  - "[[Informal food sector]]"
+  - "[[Supermarket revolution]]"
+  - "[[Traditional markets]]"
+  - "[[Socio-technical regime]]"
+  - "[[Niche]]"
 scope: focused
 tier: full
 status: draft

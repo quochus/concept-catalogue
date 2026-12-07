@@ -105,7 +105,7 @@ LIST FROM [[]] AND "4. Discuss" SORT file.name DESC
 - Ruiz-Almeida, A., & Rivera-Ferre, M. G. (2019). Internationally-based indicators to measure agri-food systems sustainability using food sovereignty as a conceptual framework. *Food Security, 11*(6), 1321–1337. https://doi.org/10.1007/s12571-019-00964-5 — recent — [Zotero](zotero://select/library/items/WVFQC8UD)
 - UNEP. (n.d.). *Law on Food (No. 18 of 2012)* [Indonesia; database entry]. Law and Environment Assistance Platform. https://leap.unep.org/en/countries/id/national-legislation/law-food-no-18-2012 — Viet Nam/ASEAN · institutional — (not in Zotero)
 - Wittman, H., & Blesh, J. (2017). Food sovereignty and Fome Zero: Connecting public food procurement programmes to sustainable rural development in Brazil. *Journal of Agrarian Change, 17*(1), 81–105. https://doi.org/10.1111/joac.12131 — case — [Zotero](zotero://select/library/items/Y855628M)
-- Wittman, H., Desmarais, A., & Wiebe, N. (2010). The origins and potential of food sovereignty. In H. Wittman, A. Desmarais, & N. Wiebe (Eds.), *Food sovereignty: Reconnecting food, nature and community* (pp. 1–14). Fernwood. — seminal · review — [Zotero](zotero://select/library/items/KE832RAM)
+- Wittman, H., Desmarais, A., & Wiebe, N. (2010). The origins and potential of food sovereignty. In H. Wittman, A. Desmarais, & N. Wiebe (Eds.), *Food sovereignty: Reconnecting food, nature and community*. — seminal · review — [Zotero](zotero://select/library/items/KE832RAM)
 
 ## Evidence
 | ID | Claim (as stated on this page) | Section | Source | Quote | Locator | Open |

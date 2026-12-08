@@ -1,10 +1,28 @@
 ---
 type: concept
-tags: [entry, concept]
-short: "The things people and organisations do with food, from producing, storing, processing and distributing it to retailing, preparing, eating and disposing of it."
-aliases: [food supply chain activities, food chain activities]
-fields: [food systems, value chains and markets, consumption and nutrition]
-related: ["[[Food system]]", "[[Food production]]", "[[Post-harvest handling and storage]]", "[[Food processing]]", "[[Food distribution and wholesale]]", "[[Food retailing]]", "[[Food consumption]]", "[[Food loss and waste]]", "[[Missing middle]]", "[[Food security]]"]
+tags:
+  - entry
+  - concept
+short: The things people and organisations do with food, from producing, storing, processing and distributing it to retailing, preparing, eating and disposing of it.
+aliases:
+  - food supply chain activities
+  - food chain activities
+fields:
+  - food systems
+  - value chains and markets
+  - consumption and nutrition
+related:
+  - "[[Food system]]"
+  - "[[Food production]]"
+  - "[[Post-harvest handling and storage]]"
+  - "[[Food processing]]"
+  - "[[Food distribution]]"
+  - "[[Food retailing]]"
+  - "[[Food consumption]]"
+  - "[[Food loss and waste]]"
+  - "[[Missing middle]]"
+  - "[[Food security]]"
+  - "[[Food wholesaling]]"
 scope: broad
 tier: full
 status: draft

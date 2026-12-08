@@ -2,7 +2,7 @@
 type: concept
 tags: [entry, concept]
 short: "Food provisioning arrangements that shorten and re-embed producer–consumer relations, carry origin information and redistribute value away from bulk commodity chains."
-aliases: [AFNs, short food supply chains, SFSCs]
+aliases: [AFNs]
 fields: [value chains and markets, food systems]
 related: ["[[Values-based supply chains]]", "[[Participatory guarantee systems]]", "[[Trust in food chains]]", "[[Connectivity]]", "[[Missing middle]]", "[[Food sovereignty]]"]
 scope: broad

@@ -4,7 +4,7 @@ tags: [entry, concept]
 short: "The right of peoples to define their own food and agriculture systems, with producers controlling land, seeds, water and markets."
 aliases: []
 fields: [food security and safety, governance and policy]
-related: ["[[Food security]]", "[[Agroecology]]", "[[Food regime]]", "[[Alternative food networks]]", "[[Food system governance]]"]
+related: ["[[Food security]]", "[[Agroecology]]", "[[Food regime]]", "[[Alternative food networks]]", "[[Food system governance]]", "[[Food environment]]"]
 scope: broad
 tier: full
 status: draft
@@ -62,7 +62,7 @@ Food sovereignty should be kept apart from neighbouring ideas. It is not nationa
 - *Unresolved.* There is no agreed answer on the scale of sovereignty (nation, people, community), on the role of trade, or on how to judge whether a food system has become more sovereign.
 
 ## Implications
-**Evidence overview.** Systematic evidence is thin, because food sovereignty is a political project more than an intervention. The one systematic review found (on community food environment interventions framed by food sovereignty, mostly in the USA) reports that *"Seven studies found that food systems interventions had a significant positive effect"* on health outcomes, while three had null findings and one null or negative results (Lofton et al., 2023, p. 1). Indicator work shows that sovereignty can be measured across countries, but these tools are not yet widely used (Ruiz-Almeida & Rivera-Ferre, 2019, PDF p. 1). Most evidence comes from case studies of movements, state programmes and local networks, summarised below. No Viet Nam case was found in Zotero; the ASEAN case is Indonesia's food law.
+**Evidence overview.** Systematic evidence is thin, because food sovereignty is a political project more than an intervention. The one systematic review found (on community [[Food environment|food environment]] interventions framed by food sovereignty, mostly in the USA) reports that *"Seven studies found that food systems interventions had a significant positive effect"* on health outcomes, while three had null findings and one null or negative results (Lofton et al., 2023, p. 1). Indicator work shows that sovereignty can be measured across countries, but these tools are not yet widely used (Ruiz-Almeida & Rivera-Ferre, 2019, PDF p. 1). Most evidence comes from case studies of movements, state programmes and local networks, summarised below. No Viet Nam case was found in Zotero; the ASEAN case is Indonesia's food law.
 
 **Cases.** Typology: arenas where food sovereignty is pursued *(Claude's grouping, not from a source)*: global movement, national law, public procurement, local market networks, and community health.
 

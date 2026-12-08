@@ -3,7 +3,7 @@ type: approach
 short: "Combining mutually reinforcing technical, social, institutional and policy innovations so they are designed, tested and scaled together rather than as single 'silver bullets'."
 aliases: [socio-technical innovation bundles, innovation bundles, bundled interventions, scaling bundles]
 fields: [innovation and scaling, food system transformation]
-related: ["[[Scaling]]", "[[Scaling science]]", "[[Intermediaries]]", "[[Agricultural innovation systems]]", "[[Food systems transformation]]", "[[Regenerative agriculture]]"]
+related: ["[[Scaling]]", "[[Scaling science]]", "[[Intermediaries]]", "[[Agricultural innovation systems]]", "[[Food systems transformation]]", "[[Regenerative agriculture]]", "[[Food safety]]"]
 scope: focused
 tier: full
 status: draft
@@ -63,7 +63,7 @@ Innovation bundling should be kept apart from its neighbours. [[Scaling]] is the
 - **Sub-Saharan Africa: farmer-led irrigation.** Irrigation was scaled by *"bundling solar pumps, drip irrigation and conservation agriculture for vegetable production"*, then testing pay-as-you-go finance (IWMI, 2021, PDF p. 6).
 - **China: Science and Technology Backyard.** The model *"brings together millions of farmers with university-based researchers"* alongside extension, input firms and local managers (Barrett et al., 2020, p. 975).
 - **Global food systems.** Combining diet shifts, lower food loss and waste, productivity gains and mitigation could avoid *"50% of projected agricultural greenhouse gas emissions by 2050"* (Sundiang et al., 2025, PDF p. 1).
-- **Backcasting use cases.** In the backcasting cases, a social bundle of youth ambassadors and women's groups *"integrated several technological innovations"*, such as food safety tracing and cold chains (Remans et al., 2024, PDF p. 7).
+- **Backcasting use cases.** In the backcasting cases, a social bundle of youth ambassadors and women's groups *"integrated several technological innovations"*, such as [[Food safety|food safety]] tracing and cold chains (Remans et al., 2024, PDF p. 7).
 
 Together the cases show that bundles that work combine a technology with the finance, services and institutions that make it usable, and that they are assembled for a place rather than copied. For IP1+ work in Laos and Cambodia, the concept suggests pairing practices such as cover crops with seed supply, finance and market incentives, and using scaling readiness to find the bottleneck component (see [[Scaling]] and [[Regenerative agriculture]]).
 

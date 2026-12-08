@@ -3,7 +3,7 @@ type: approach
 short: "Farming that aims to restore soil health and the wider ecosystem, defined variously by practices (cover crops, reduced tillage, livestock integration) or by outcomes (soil carbon, biodiversity)."
 aliases: [regenerative farming, RA]
 fields: [sustainable agriculture, agroecology]
-related: ["[[Conservation agriculture]]", "[[Agroecology]]", "[[Carbon sequestration]]", "[[Sustainable intensification]]", "[[Values of sustainable agri-food products]]", "[[Incentives]]"]
+related: ["[[Conservation agriculture]]", "[[Agroecology]]", "[[Carbon sequestration]]", "[[Sustainable intensification]]", "[[Values of sustainable agri-food products]]", "[[Incentives]]", "[[Missing middle]]"]
 scope: focused
 tier: full
 status: draft

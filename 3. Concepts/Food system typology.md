@@ -4,7 +4,7 @@ tags: [entry, framework]
 short: "A classification of food systems into a few types (traditional to industrial, or dominant, niche and hybrid) used to compare places, generate hypotheses and tailor policy."
 aliases: [food system typologies, food system types, agrifood systems typology, traditional mixed modern food systems, typology of food systems]
 fields: [food systems, sustainability transitions, research methods]
-related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Co-existence of food systems]]", "[[Food systems metrics and dashboards]]", "[[Food system transitions]]", "[[Supermarket revolution]]", "[[True cost accounting]]", "[[Nutrition transition]]"]
+related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Co-existence of food systems]]", "[[Food systems metrics and dashboards]]", "[[Food system transitions]]", "[[Supermarket revolution]]", "[[True cost accounting]]", "[[Nutrition transition]]", "[[Traditional markets]]", "[[Food environment]]"]
 scope: focused
 tier: compact
 status: draft
@@ -72,7 +72,7 @@ The concept needs boundaries. A typology is not a theory of change, even though 
 - *Hidden diversity.* Typologies are useful because *"they illustrate the complexity of food systems"* (HLPE, 2017, p. 35), but the full picture *"cannot be adequately conveyed through a typology"* (Fanzo et al., 2020, p. 244), and they *"mask meaningful heterogeneity within categories and countries"* (Arslan et al., 2024, p. 10).
 - *Linear story.* The traditional-to-modern sequence suggests one path; studies in Thailand and Viet Nam find durable mixes instead. Kelly et al. (2015, p. 445) expect that *"the short to mid-term outcome may be a bifurcated food system"*.
 - *Normative bias.* Labelling traditional systems by their undernutrition can hide their strengths, such as fresh food and livelihoods, which Cadilhon et al. (2006) and Kelly et al. (2015) stress.
-- *Proxy choice.* Supermarket density is a key FAO variable, so the index partly measures retail modernisation; in a country such as Viet Nam, with few supermarkets but dense traditional markets, this may understate how diverse its food environments are *(Claude's reading, not from a source)*.
+- *Proxy choice.* Supermarket density is a key FAO variable, so the index partly measures retail modernisation; in a country such as Viet Nam, with few supermarkets but dense [[Traditional markets|traditional markets]], this may understate how diverse its food environments are *(Claude's reading, not from a source)*.
 - *Unresolved:* whether typologies should classify countries, places or chains, and how to handle co-existing types within one unit.
 
 ## Implications

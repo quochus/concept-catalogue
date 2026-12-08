@@ -54,6 +54,7 @@ Food distribution is one of the [[Food system activities]] and part of the [[Mis
 **Debates**
 - *Long or short chains.* Short chains promise proximity, but their logistics can be costly and inefficient (Paciarotti & Torregiani, 2021, p. 428).
 - *Modern or traditional logistics.* Cold chains and distribution centres improve safety but favour large firms *(Claude's inference)*.
+- *Public or private.* Some countries run public distribution systems for staples, while most fresh food moves through private and informal logistics; the balance between the two matters for resilience in crises (Singh et al., 2021, p. 1993).
 - *Unresolved.* How to extend cold chains to small actors at affordable cost.
 
 ## Implications
@@ -68,7 +69,7 @@ Distribution also shapes the [[Food environment]]. Where cold chains and roads a
 Together, the cases show that distribution is where perishable, nutrient-dense foods are most at risk of loss and contamination, and where infrastructure gaps hit rural and small actors hardest. For Viet Nam, cold chain investment and shared logistics for small producers could improve both food safety and access *(Claude's synthesis)*; see [[Cold chain]] for detail.
 
 ## Own works
-- Cold chain and food loss in the Vietnamese food chain — [Zotero](zotero://select/library/items/QF6NGNJE)
+- Nguyen, Q. (2026). *Food system transitions in lower and middle-income countries: Exploring the missing middle in the cases of Vietnam* [Doctoral dissertation, Wageningen University]. https://doi.org/10.18174/680985 — [Zotero](zotero://select/library/items/6JXTYFJT)
 
 ## Comparison with my first take
 First take skipped (8 Dec 2026), so there is nothing to compare yet.

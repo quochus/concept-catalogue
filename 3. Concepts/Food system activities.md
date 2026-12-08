@@ -23,6 +23,9 @@ related:
   - "[[Missing middle]]"
   - "[[Food security]]"
   - "[[Food wholesaling]]"
+  - "[[Food environment]]"
+  - "[[Food safety]]"
+  - "[[Traditional markets]]"
 scope: broad
 tier: full
 status: draft
@@ -64,7 +67,7 @@ The concept also needs boundaries. Activities are not the same as actors: one ac
   3. **Post-harvest handling, storage and aggregation**: collecting, sorting, cooling and storing produce from many small farms (Neven, 2014, p. 10). See [[Post-harvest handling and storage]].
   4. **Processing and packaging**: adds value but may *"alter the appearance, storage life, nutritional value, and content of the raw materials"* (Ericksen, 2008, p. 238). See [[Food processing]].
   5. **Transport, wholesale and logistics**: the midstream that links rural production to urban demand (Reardon, 2015, p. 46). See [[Food distribution and wholesale]].
-  6. **Retail and food service**: traditional and wet markets, supermarkets, convenience stores, street vendors and restaurants (HLPE, 2017, p. 24). See [[Food retailing]].
+  6. **Retail and food service**: traditional and [[Traditional markets|wet markets]], supermarkets, convenience stores, street vendors and restaurants (HLPE, 2017, p. 24). See [[Food retailing]].
   7. **Acquisition, preparation and consumption**: what households buy, cook, eat and share, shaped by the food environment (HLPE, 2017, p. 11). See [[Food consumption]].
   8. **Loss, waste and disposal**: the end of the chain, included by van Berkum et al. (2018, PDF p. 8) and the HLPE (2017, p. 24). See [[Food loss and waste]].
 
@@ -90,7 +93,7 @@ The concept also needs boundaries. Activities are not the same as actors: one ac
 **Debates**
 - *Where consumption belongs.* Ericksen (2008) and Ingram (2011) treat consuming as an activity; the HLPE (2017) treats it as consumer behaviour inside a food environment, which shifts the focus from supply to choice.
 - *Modernisation as progress.* A modernisation view expects supermarkets and formal processors to replace traditional channels. Studies in Viet Nam and Indonesia show traditional retail is *"adaptive and resilient to its modern competitors"* (Vetter et al., 2019, p. 1).
-- *Formalising the informal.* Some argue informal activities must be formalised for food safety and tax; others argue they should be supported as they are, because they feed and employ the poor (Termeer et al., 2024, PDF p. 2).
+- *Formalising the informal.* Some argue informal activities must be formalised for [[Food safety|food safety]] and tax; others argue they should be supported as they are, because they feed and employ the poor (Termeer et al., 2024, PDF p. 2).
 - *Unresolved:* how to measure activities in the informal midstream, and whether a shift toward modern processing and retail improves or harms diets in a given setting.
 
 ## Implications

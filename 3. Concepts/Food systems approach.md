@@ -4,7 +4,7 @@ tags: [entry, approach]
 short: "A way of analysing and acting on food issues that looks at the whole food system, its activities, drivers, outcomes, feedbacks and trade-offs, rather than one sector or chain."
 aliases: [FSA, food system approach, food systems thinking, systems approach to food]
 fields: [food systems, governance and policy, research methods]
-related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Food system activities]]", "[[Food system drivers]]", "[[Food system outcomes]]", "[[Leverage points]]", "[[Food system governance]]", "[[Food systems metrics and dashboards]]"]
+related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Food system activities]]", "[[Food system drivers]]", "[[Food system outcomes]]", "[[Leverage points]]", "[[Food system governance]]", "[[Food systems metrics and dashboards]]", "[[Food environment]]"]
 scope: broad
 tier: full
 status: draft
@@ -43,7 +43,7 @@ The approach should be kept apart from its neighbours. It is not the [[Food syst
 - The approach widens the problem frame. Rosenzweig et al. (2020, p. 94) show that a food system frame *"breaks down entrenched sectoral categories and existing adaptation and mitigation silos"*, so that emissions from farming, transport, industry and households are counted together.
 - It reveals feedbacks and side effects. Holistic frameworks *"help to identify the full range of interactions"* (Ericksen et al., 2010, p. 37), including unintended effects of one policy on another outcome.
 - It surfaces trade-offs and synergies between goals, which is why it is used for nexus problems such as water and food in deltas (Terwisscha van Scheltinga et al., 2025, PDF p. 5).
-- It locates entry points. Looking across the whole system helps find intervention points outside agriculture, for example in retail, the food environment or trade (Ingram, 2011, p. 422).
+- It locates entry points. Looking across the whole system helps find intervention points outside agriculture, for example in retail, the [[Food environment|food environment]] or trade (Ingram, 2011, p. 422).
 - It encourages collaboration across disciplines and sectors; Neff et al. (2015, p. 1908) list interdisciplinary collaboration as one of four benefits.
 
 **Conditions**

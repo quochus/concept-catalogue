@@ -4,7 +4,7 @@ tags: [entry, concept]
 short: "Food systems that deliver food security and nutrition for all now without compromising the economic, social and environmental bases for future generations; a normative and contested goal."
 aliases: [sustainable food system, SFS, sustainability of food systems, food system sustainability]
 fields: [food systems, sustainability transitions, governance and policy]
-related: ["[[Food system]]", "[[Food system outcomes]]", "[[Food systems transformation]]", "[[Sustainable healthy diets]]", "[[Planetary boundaries]]", "[[Agroecology]]", "[[Food system resilience]]", "[[Food security]]", "[[Food system governance]]"]
+related: ["[[Food system]]", "[[Food system outcomes]]", "[[Food systems transformation]]", "[[Sustainable healthy diets]]", "[[Planetary boundaries]]", "[[Agroecology]]", "[[Food system resilience]]", "[[Food security]]", "[[Food system governance]]", "[[Food production]]"]
 scope: broad
 tier: full
 status: draft
@@ -54,7 +54,7 @@ The concept should be kept apart from its neighbours. Sustainable food systems d
 
 **Measurement**
 - Composite indices score countries across the four dimensions (Béné et al., 2020; Béné et al., 2022).
-- Planetary boundary targets set limits for food production and diets (Willett et al., 2019).
+- Planetary boundary targets set limits for [[Food production|food production]] and diets (Willett et al., 2019).
 - Life-cycle assessment measures environmental impacts per product, though Garnett (2014) notes it tends to favour efficiency solutions.
 - Participatory assessments and food system profiles set local priorities, as in Viet Nam, where stakeholders *"identified 25 priority research questions"* (Raneri et al., 2019, p. iii).
 

@@ -25,6 +25,8 @@ related:
   - "[[Market systems]]"
   - "[[Food system governance]]"
   - "[[Food regime]]"
+  - "[[Food safety]]"
+  - "[[Traditional markets]]"
 scope: broad
 tier: full
 status: draft
@@ -71,7 +73,7 @@ The concept also needs boundaries with its neighbours. A food system is not the 
 - Several kinds of food system can also exist side by side in one country, from dominant to niche and hybrid forms (Gaitán-Cremaschi et al., 2019, PDF p. 3), and *"the boundaries between the dominant food systems and the niche food systems are blurry"* (PDF p. 6).
 - Leeuwis et al. (2021, p. 762) make the same point in systems terms: rather than one food system with one logic, *"there exist multiple parallel systems that serve different producers and consumers"*.
 - In Viet Nam, Raneri et al. (2019, p. iii) describe food systems that *"are undergoing rapid transformation"*, with modern and traditional retail growing together.
-- Policy has tried to speed up one side of this: in Hanoi the government relied on *"replacing wet markets with supermarkets"* to manage food safety, yet this modernisation *"reaches only a minor segment of the population"* (Wertheim-Heck et al., 2015, p. 95).
+- Policy has tried to speed up one side of this: in Hanoi the government relied on *"replacing wet markets with supermarkets"* to manage [[Food safety|food safety]], yet this modernisation *"reaches only a minor segment of the population"* (Wertheim-Heck et al., 2015, p. 95).
 - Because the concept must work across such different conditions, measuring it is a challenge of its own.
 
 **Measurement**
@@ -95,7 +97,7 @@ The concept also needs boundaries with its neighbours. A food system is not the 
 
 | Case | Where, when | Type | What was done | Outcomes reported | Source |
 |---|---|---|---|---|---|
-| Rural–urban transect profile | North Viet Nam (Hanoi to Moc Chau), 2021 | Regional profile | Mapped supply chains, food environments, drivers and diets along a transect using the HLPE elements | Traditional markets remain *"the typical food outlets for all consumers"* (p. 10); *"only 8.4% of urban households usually purchase food at these modern outlets"* (p. 10) | Huynh et al. (2021) |
+| Rural–urban transect profile | North Viet Nam (Hanoi to Moc Chau), 2021 | Regional profile | Mapped supply chains, food environments, drivers and diets along a transect using the HLPE elements | [[Traditional markets]] remain *"the typical food outlets for all consumers"* (p. 10); *"only 8.4% of urban households usually purchase food at these modern outlets"* (p. 10) | Huynh et al. (2021) |
 | City-region food mapping | Bahir Dar, Hanoi and Cali, 2023 | City-region system | Reviewed food flow mapping in *"Bahir Dar (Ethiopia), Hanoi (Vietnam), and Cali (Colombia)"* (PDF p. 1) | Mapping is useful but limited by informal flows and missing data on nutrition outcomes | Liddy et al. (2023) |
 | Vegetable food systems | Chile, 2010s | Co-existing system types | Characterised production systems and value chains, then classified them as dominant, niche or hybrid | The analysis *"resulted in a typology of five vegetable food system types"* (PDF p. 14); types I and V were dominant (PDF p. 16) | Gaitán-Cremaschi et al. (2019) |
 | Beef value chains | South-east Cambodia, 2010s | Commodity system | Adapted Ostrom's social-ecological systems framework, treating food systems as *"a type of SES"* (p. 883), to diagnose smallholders' problems *"accessing value chains for premium-priced beef"* (p. 881) | A modified framework that treats processing and trade as part of the system, not outside it | Marshall (2015) |

@@ -3,7 +3,7 @@ type: concept
 short: "Willingness of consumers and chain actors to rely on others for food qualities they cannot check themselves, based on beliefs about those actors' competence, care and openness."
 aliases: [consumer trust, trust in food, food trust, system trust]
 fields: [value chains and markets, consumption and nutrition, food security and safety]
-related: ["[[Credence attributes]]", "[[Sustainability certification]]", "[[Participatory guarantee systems]]", "[[Connectivity]]", "[[Market linkages]]", "[[Values-based supply chains]]", "[[Alternative food networks]]"]
+related: ["[[Credence attributes]]", "[[Sustainability certification]]", "[[Participatory guarantee systems]]", "[[Connectivity]]", "[[Market linkages]]", "[[Values-based supply chains]]", "[[Alternative food networks]]", "[[Traditional markets]]"]
 scope: focused
 tier: full
 status: draft
@@ -53,7 +53,7 @@ Trust must be kept apart from its neighbours. [[Credence attributes]] are the pr
 
 **Debates**
 - One debate is about where trust should sit. Some see a shift from personal to institutional trust as the price of modern food systems; others argue for re-embedding consumers so that they can trust reflexively rather than depend (Meyer et al., 2012, p. 635).
-- A second is about misplaced trust. In Viet Nam, *"an excessive trust is granted to supermarket quality"* even where it is not safer than wet markets (Figuié et al., 2019, p. 158).
+- A second is about misplaced trust. In Viet Nam, *"an excessive trust is granted to supermarket quality"* even where it is not safer than [[Traditional markets|wet markets]] (Figuié et al., 2019, p. 158).
 - A third is political: *"Public–private partnerships require trust, which itself relies on responsibility, accountability and transparency"*, and critics argue that *"Given its track record, Big Food does not engender trust"* (Yates et al., 2021, PDF p. 1).
 - What remains unresolved is whether building trust should be a goal in itself or a means to make trust deserved.
 

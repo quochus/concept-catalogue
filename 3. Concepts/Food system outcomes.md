@@ -4,7 +4,7 @@ tags: [entry, concept]
 short: "The results of food system activities for food and nutrition security and health, livelihoods and social equity, and the environment, including their synergies and trade-offs."
 aliases: [outcomes of food systems, food system performance, food system impacts]
 fields: [food systems, food security and safety, consumption and nutrition]
-related: ["[[Food system]]", "[[Food system activities]]", "[[Food system drivers]]", "[[Food security]]", "[[Sustainable food systems]]", "[[Food systems metrics and dashboards]]", "[[Food system resilience]]"]
+related: ["[[Food system]]", "[[Food system activities]]", "[[Food system drivers]]", "[[Food security]]", "[[Sustainable food systems]]", "[[Food systems metrics and dashboards]]", "[[Food system resilience]]", "[[Food safety]]", "[[Food production]]"]
 scope: focused
 tier: full
 status: draft
@@ -38,7 +38,7 @@ The concept should be separated from its neighbours. Outcomes are not activities
 **Components**
 - Frameworks group outcomes differently:
   - *Ericksen (2008, p. 240):* food security; environmental security and natural capital; social welfare.
-  - *Ingram (2011, p. 420; Fig. 1, p. 421):* food security in three components, *"each of which comprises three elements"* (p. 420): availability (production, distribution, exchange), access (affordability, allocation, preference) and utilisation (nutritional value, social value, food safety). Beside these sit social welfare (income, employment, wealth, social, political and human capital) and environmental welfare (ecosystem stocks and flows, ecosystem services, access to natural capital).
+  - *Ingram (2011, p. 420; Fig. 1, p. 421):* food security in three components, *"each of which comprises three elements"* (p. 420): availability (production, distribution, exchange), access (affordability, allocation, preference) and utilisation (nutritional value, social value, [[Food safety|food safety]]). Beside these sit social welfare (income, employment, wealth, social, political and human capital) and environmental welfare (ecosystem stocks and flows, ecosystem services, access to natural capital).
   - *HLPE (2017, p. 11, p. 54):* diets as the link to nutrition and health outcomes (undernutrition, micronutrient deficiencies, overweight and obesity, diet-related disease), with social, economic and environmental impacts.
   - *FAO (2018):* economic, social and environmental sustainability.
   - *Béné et al. (2020, PDF p. 3):* environment, economic, social, and food security and nutrition.
@@ -92,7 +92,7 @@ Stefanovic et al. (2020, PDF p. 2) carried out a systematic review of the outcom
 
 **A global sustainability metric.** Béné et al. (2020) built a country-level metric from indicators in the four dimensions and compared it with drivers. Scoring outcomes jointly showed that no country does well on all dimensions, which made trade-offs between environmental and nutrition outcomes visible.
 
-**The safe operating space for food systems.** Willett et al. (2019, PDF p. 1) set scientific targets for healthy diets and for food production *"established for six key Earth system processes"*. Outcomes are judged against limits rather than against past performance, which turns outcome assessment into a normative standard.
+**The safe operating space for food systems.** Willett et al. (2019, PDF p. 1) set scientific targets for healthy diets and for [[Food production|food production]] *"established for six key Earth system processes"*. Outcomes are judged against limits rather than against past performance, which turns outcome assessment into a normative standard.
 
 **Informal midstream actors.** Termeer et al. (2024) review how informal processors, traders and vendors affect food system outcomes in low- and middle-income countries. Informal vending supplies affordable and nutritious food, but also raises food safety and labour concerns, so the same actors produce good and bad outcomes at once.
 

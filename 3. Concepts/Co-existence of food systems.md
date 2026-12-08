@@ -25,6 +25,8 @@ related:
   - "[[Niche]]"
   - "[[Food regime]]"
   - "[[Livestock transition]]"
+  - "[[Food safety]]"
+  - "[[Sustainability transitions]]"
 scope: focused
 tier: full
 status: draft
@@ -41,7 +43,7 @@ last_reviewed: 2026-12-07
 
 The idea that several food systems can exist side by side grew out of a critique of modernisation narratives. In the 1990s and 2000s, research on the [[Supermarket revolution]] predicted that modern retail and integrated chains would replace traditional markets in developing countries, as they had in rich ones. Field studies in South-east Asia questioned this. In Ho Chi Minh City, Cadilhon et al. (2006, p. 31) found modern and traditional vegetable chains *"segmented in their product focus"*, with modern channels holding only a small share, and argued that policy should not push modernisation at the expense of traditional channels. In Thailand, Kelly et al. (2015, p. 445) concluded that *"the short to mid-term outcome may be a bifurcated food system"* in which both formats keep their market share. Co-existence entered the vocabulary as the observed alternative to replacement.
 
-Two research communities then gave the idea theoretical form, for different reasons. Nutrition and food policy research recognised that national food system types are averages; the HLPE (2017, p. 35) stated that *"multiple food systems co-exist simultaneously within any given country"*, and repeated the caveat when linking types to malnutrition (p. 53). Sustainability transition research needed a way to describe the regime and its alternatives at the same time. Gaitán-Cremaschi et al. (2019, PDF p. 5) argued that mapping *"the diversity of co-existing food systems in a certain geographical area"* fits the multi-level perspective, and that because boundaries between dominant and niche systems are blurry, *"hybrid food systems constituted by a mix of regime-induced and niche-induced innovations"* also exist (PDF p. 6). Leeuwis et al. (2021, p. 762) drew the governance implication: rather than one food system, *"there exist multiple parallel systems that serve different producers and consumers"*.
+Two research communities then gave the idea theoretical form, for different reasons. Nutrition and food policy research recognised that national food system types are averages; the HLPE (2017, p. 35) stated that *"multiple food systems co-exist simultaneously within any given country"*, and repeated the caveat when linking types to malnutrition (p. 53). [[Sustainability transitions|Sustainability transition]] research needed a way to describe the regime and its alternatives at the same time. Gaitán-Cremaschi et al. (2019, PDF p. 5) argued that mapping *"the diversity of co-existing food systems in a certain geographical area"* fits the multi-level perspective, and that because boundaries between dominant and niche systems are blurry, *"hybrid food systems constituted by a mix of regime-induced and niche-induced innovations"* also exist (PDF p. 6). Leeuwis et al. (2021, p. 762) drew the governance implication: rather than one food system, *"there exist multiple parallel systems that serve different producers and consumers"*.
 
 In current use, co-existence means that distinct food systems, each a combination of production practices, chains, outlets, consumers and support structures, operate in the same place and period, with different logics and outcomes. In agroecology research, Dumont et al. (2020, p. 98) describe *"coexistence between two socio-technical configurations of production"* in Belgian vegetables, and note that *"they support radically different visions of sustainability"* (p. 99). In Viet Nam, Nguyen-Minh et al. (2023) analyse pork and vegetable networks as regimes, niches and niche-regimes; the latter are *"empowered niches which contribute significantly to fulfilling societal functioning"* without replacing the regime (PDF p. 2). Each network *"can only be responsible for parts of their functions"* within the wider food system (PDF p. 3). Co-existence therefore links the [[Food system typology]] to [[Food system transitions]].
 
@@ -80,7 +82,7 @@ The concept should be kept apart from its neighbours. Co-existence is not the sa
 - *Temporary or lasting?* Modernisation views expect convergence on supermarkets; evidence from Indonesia shows traditional retail is *"adaptive and resilient to its modern competitors"* (Vetter et al., 2019, p. 1).
 - *Who benefits from modernisation?* In Indonesia *"only the asset-rich farmers who are able to make the ‘supermarket grade’"* gained (Vetter et al., 2019, p. 2), and in Hanoi modern retail *"reaches only a minor segment of the population"* (Wertheim-Heck et al., 2015, p. 95).
 - *One regime or many?* Transition studies speak of a regime with niches; pluralists argue for multiple orders with no single centre (Niederle, 2018, p. 1460).
-- *Unresolved:* whether co-existence is a stable feature to govern, or a transition to steer, and how policy should treat informal and traditional systems that feed the poor but raise food safety concerns.
+- *Unresolved:* whether co-existence is a stable feature to govern, or a transition to steer, and how policy should treat informal and traditional systems that feed the poor but raise [[Food safety|food safety]] concerns.
 
 ## Implications
 

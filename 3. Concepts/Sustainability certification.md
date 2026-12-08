@@ -3,7 +3,7 @@ type: concept
 short: "Voluntary standards for social and environmental production practices, with compliance checked by an independent body and signalled to buyers through a label or claim."
 aliases: [eco-labelling, ecolabels, voluntary sustainability standards, VSS, third-party certification]
 fields: [value chains and markets, governance and policy, sustainable agriculture]
-related: ["[[Trust in food chains]]", "[[Credence attributes]]", "[[Participatory guarantee systems]]", "[[Willingness to pay]]", "[[Incentives]]", "[[Inclusive value chains]]"]
+related: ["[[Trust in food chains]]", "[[Credence attributes]]", "[[Participatory guarantee systems]]", "[[Willingness to pay]]", "[[Incentives]]", "[[Inclusive value chains]]", "[[Alternative food networks]]", "[[Blue transition]]"]
 scope: focused
 tier: full
 status: draft
@@ -50,7 +50,7 @@ Certification also needs to be kept apart from its neighbours. [[Participatory g
 - The main problem is selection: certified farms differ from others before they are certified.
 - Rigorous studies construct *"a credible counterfactual outcome"* through randomisation or quasi-experimental methods (Blackman & Rivera, 2011, p. 1177), but they are few.
 - On the demand side, discrete choice experiments estimate the marginal willingness to pay for a label (Bastounis et al., 2021).
-- Reviews of food security effects find that outcomes beyond income remain *"a blind spot in the literature on certiﬁcation impacts"* (Schleifer & Sun, 2020, PDF p. 1). The thin evidence base shapes the debates.
+- Reviews of [[Food security|food security]] effects find that outcomes beyond income remain *"a blind spot in the literature on certiﬁcation impacts"* (Schleifer & Sun, 2020, PDF p. 1). The thin evidence base shapes the debates.
 
 **Debates**
 - The first debate is about impact. The largest systematic review found *"limited and mixed evidence"* on socio-economic effects, with *"no evidence that total household income improves with certification"* (Oya et al., 2018, p. 282).

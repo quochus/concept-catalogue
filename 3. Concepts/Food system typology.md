@@ -4,7 +4,7 @@ tags: [entry, framework]
 short: "A classification of food systems into a few types (traditional to industrial, or dominant, niche and hybrid) used to compare places, generate hypotheses and tailor policy."
 aliases: [food system typologies, food system types, agrifood systems typology, traditional mixed modern food systems, typology of food systems]
 fields: [food systems, sustainability transitions, research methods]
-related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Co-existence of food systems]]", "[[Food systems metrics and dashboards]]", "[[Food system transitions]]", "[[Supermarket revolution]]", "[[True cost accounting]]"]
+related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Co-existence of food systems]]", "[[Food systems metrics and dashboards]]", "[[Food system transitions]]", "[[Supermarket revolution]]", "[[True cost accounting]]", "[[Nutrition transition]]"]
 scope: focused
 tier: compact
 status: draft
@@ -53,7 +53,7 @@ The concept needs boundaries. A typology is not a theory of change, even though 
 - *Gaitán-Cremaschi et al. (2019), three positions*: dominant, niche and hybrid systems, defined by combinations of production systems, value chains and support structures (PDF p. 8).
 
 **Logic**
-- Nutrition and FAO typologies follow the logic of structural and nutrition transition: as farm productivity, incomes, supermarkets and urbanisation rise, systems move toward the industrial pole, and the burden shifts from undernutrition to obesity (HLPE, 2017, p. 54; Marshall et al., 2021, p. 9).
+- Nutrition and FAO typologies follow the logic of structural and [[Nutrition transition|nutrition transition]]: as farm productivity, incomes, supermarkets and urbanisation rise, systems move toward the industrial pole, and the burden shifts from undernutrition to obesity (HLPE, 2017, p. 54; Marshall et al., 2021, p. 9).
 - But the modern pole is not better on all counts: moving toward it *"is not exclusively associated with desirable outcomes"* (Marshall et al., 2021, p. 12), and higher categories *"do not necessarily provide"* a better agrifood system on every dimension (Arslan et al., 2024, p. 4).
 - Transition typologies follow the multi-level perspective: dominant systems reflect the regime, niches carry alternatives, and *"hybrid systems may be promising in transition processes"* (Gaitán-Cremaschi et al., 2019, PDF p. 8).
 

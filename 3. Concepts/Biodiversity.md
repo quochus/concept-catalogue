@@ -4,7 +4,7 @@ tags: [entry, concept]
 short: "The variety of living organisms at the genetic, species and ecosystem levels, including their abundance, traits and interactions, which shapes how ecosystems work."
 aliases: [biological diversity]
 fields: [natural resource management]
-related: ["[[Agrobiodiversity]]", "[[Ecosystem services]]", "[[Nature-based solutions]]", "[[Social-ecological systems]]"]
+related: ["[[Agrobiodiversity]]", "[[Ecosystem services]]", "[[Nature-based solutions]]", "[[Social-ecological systems]]", "[[Ecosystem-based adaptation]]"]
 scope: broad
 tier: compact
 status: draft

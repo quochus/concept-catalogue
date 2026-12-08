@@ -4,7 +4,7 @@ tags: [entry, concept]
 short: "The ability to follow a food product and access recorded information about it, backward to its origin and forward to its buyers, across the supply chain."
 aliases: [food traceability, traceability system, tracking and tracing, farm-to-fork traceability]
 fields: [value chains and markets, food security and safety]
-related: ["[[Supply chain technologies (fruits and vegetables)]]", "[[Transparency]]", "[[Trust in food chains]]", "[[Credence attributes]]", "[[Sustainability certification]]", "[[Cold chain]]"]
+related: ["[[Supply chain technologies (fruits and vegetables)]]", "[[Transparency]]", "[[Trust in food chains]]", "[[Credence attributes]]", "[[Sustainability certification]]", "[[Cold chain]]", "[[Biosecurity]]"]
 scope: focused
 tier: compact
 status: draft

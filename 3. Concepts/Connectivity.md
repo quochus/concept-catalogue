@@ -3,7 +3,7 @@ type: concept
 short: "Agroecological principle of proximity and confidence between producers and consumers; more broadly, the links among food-system actors and between people and nature."
 aliases: []
 fields: [agroecology, value chains and markets, food systems]
-related: ["[[Agroecology]]", "[[Short food supply chains]]", "[[Proximity]]", "[[Trust in food chains]]", "[[Values of sustainable agri-food products]]", "[[Leverage points]]"]
+related: ["[[Agroecology]]", "[[Short food supply chains]]", "[[Proximity]]", "[[Trust in food chains]]", "[[Values of sustainable agri-food products]]", "[[Leverage points]]", "[[Alternative food networks]]"]
 scope: focused
 tier: full
 status: draft

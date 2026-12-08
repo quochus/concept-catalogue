@@ -4,7 +4,7 @@ tags: [entry, concept]
 short: "Long-term, multi-dimensional shifts in how a society produces, distributes and consumes food, in which technologies, practices, markets, rules and meanings change together."
 aliases: [food system transition, agri-food transitions, agrifood system transitions, sustainability transitions in food systems]
 fields: [sustainability transitions, food systems]
-related: ["[[Food system]]", "[[Food systems transformation]]", "[[Multi-level perspective]]", "[[Socio-technical regime]]", "[[Transition pathways]]", "[[Missing middle]]"]
+related: ["[[Food system]]", "[[Food systems transformation]]", "[[Multi-level perspective]]", "[[Socio-technical regime]]", "[[Transition pathways]]", "[[Missing middle]]", "[[Food regime]]", "[[Nutrition transition]]", "[[Livestock transition]]"]
 scope: broad
 tier: full
 status: draft
@@ -33,7 +33,7 @@ Food system transitions overlap with three neighbouring ideas. The [[Nutrition t
 
 ## Features
 **Components**
-- The MLP gives the standard components. Niches are protected spaces where radical alternatives develop, such as organic farming, alternative food networks or new retail formats.
+- The MLP gives the standard components. Niches are protected spaces where radical alternatives develop, such as organic farming, [[Alternative food networks|alternative food networks]] or new retail formats.
 - The regime is the dominant configuration of farms, firms, retailers, policies, infrastructures and consumer routines.
 - The landscape is the slow-changing context of demography, climate, prices and politics. In food systems research the landscape is the weakest part: El Bilali's (2019a, p. 1) review finds that the *"landscape level is generally overlooked"*.
 - Some authors add hybrid forms, *"empowered niches which contribute significantly to fulfilling societal functioning"* without yet replacing the regime (Nguyen-Minh et al., 2023, p. 2). How these components produce change is the work of mechanisms.
@@ -48,7 +48,7 @@ Food system transitions overlap with three neighbouring ideas. The [[Nutrition t
 - Food transitions are shaped by context. In low- and middle-income countries, regimes are often fragmented and informal, and the state plays a large role.
 - Wieczorek (2018, p. 212) argues that such contexts call for adapting the MLP, not just applying it.
 - Modern and traditional systems often grow side by side; in Indonesia *"traditional markets still dominate and grow in parallel with the modern food retail sector"* (Vetter et al., 2019, p. 2).
-- Food security goals can work against sustainability goals: El Bilali (2019b, p. 559) notes that *"the quest for food security (especially through intensification) may undermine transition"*. These conditions make it hard to know what to measure.
+- [[Food security|Food security]] goals can work against sustainability goals: El Bilali (2019b, p. 559) notes that *"the quest for food security (especially through intensification) may undermine transition"*. These conditions make it hard to know what to measure.
 
 **Measurement**
 - Most studies use qualitative, historical case analysis. Researchers identify niches, regimes and landscape factors from documents and interviews, then trace interactions over periods of years or decades.

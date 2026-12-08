@@ -4,7 +4,7 @@ tags: [entry, approach]
 short: "The deliberate integration of trees or shrubs with crops and/or livestock on the same land, managed for ecological and economic interactions."
 aliases: []
 fields: [agroecology, sustainable agriculture, natural resource management]
-related: ["[[Agroecology]]", "[[Agrobiodiversity]]", "[[Nature-based solutions]]", "[[Carbon sequestration]]", "[[Landscape approach]]"]
+related: ["[[Agroecology]]", "[[Agrobiodiversity]]", "[[Nature-based solutions]]", "[[Carbon sequestration]]", "[[Landscape approach]]", "[[Ecosystem-based adaptation]]"]
 scope: broad
 tier: compact
 status: draft

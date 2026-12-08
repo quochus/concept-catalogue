@@ -4,7 +4,7 @@ tags: [entry, approach]
 short: "A way of analysing and acting on food issues that looks at the whole food system, its activities, drivers, outcomes, feedbacks and trade-offs, rather than one sector or chain."
 aliases: [FSA, food system approach, food systems thinking, systems approach to food]
 fields: [food systems, governance and policy, research methods]
-related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Food system activities]]", "[[Food system drivers]]", "[[Food system outcomes]]", "[[Leverage points]]", "[[Food system governance]]"]
+related: ["[[Food system]]", "[[HLPE food systems framework]]", "[[Food system activities]]", "[[Food system drivers]]", "[[Food system outcomes]]", "[[Leverage points]]", "[[Food system governance]]", "[[Food systems metrics and dashboards]]"]
 scope: broad
 tier: full
 status: draft
@@ -19,7 +19,7 @@ last_reviewed: 2026-12-07
 
 ## Definitions
 
-The food systems approach grew out of a frustration with sectoral research. In the 2000s, food security research on global environmental change concentrated on how climate would affect crop yields. Ericksen et al. (2010, p. 30) argued that this was too narrow, because *"key to systems or complexity analysis is an emphasis on dynamics, interactions and feedbacks"* across scales and levels. The GECAFS programme turned this into a research approach. Ingram (2011, p. 422) stressed its practical value: looking across all food system activities *"offers the chance of identifying intervention points that might not be apparent"* if only agriculture is studied. The approach therefore began as a research stance: start from the whole [[Food system]], not from one link in it.
+The food systems approach grew out of a frustration with sectoral research. In the 2000s, [[Food security|food security]] research on global environmental change concentrated on how climate would affect crop yields. Ericksen et al. (2010, p. 30) argued that this was too narrow, because *"key to systems or complexity analysis is an emphasis on dynamics, interactions and feedbacks"* across scales and levels. The GECAFS programme turned this into a research approach. Ingram (2011, p. 422) stressed its practical value: looking across all food system activities *"offers the chance of identifying intervention points that might not be apparent"* if only agriculture is studied. The approach therefore began as a research stance: start from the whole [[Food system]], not from one link in it.
 
 Its meaning then widened from research to policy and practice. Public health scholars in the United States took it up because diet-related disease could not be explained by health policy alone; Neff et al. (2015, p. 1908) describe a food systems approach as one that *"emphasizes the relationships between and feedback loops among these parts"*. Development agencies followed. Van Berkum et al. (2018, PDF p. 4) present it as *"a useful interdisciplinary conceptual framework"* for research and policy, which *"sheds light on non-linear processes in the food system"* and on trade-offs between policy goals. FAO (2018) went one step further and defined the approach as *"a way of thinking and doing"* that considers the food system in its totality. The shift was driven by new policy problems, first climate change and then the double burden of malnutrition and the Sustainable Development Goals, that cut across ministries and could not be handled one sector at a time.
 
@@ -53,7 +53,7 @@ The approach should be kept apart from its neighbours. It is not the [[Food syst
 - Political will to accept trade-offs matters: policy processes favouring a productivity agenda can absorb the language of the approach without changing priorities (Kugelberg et al., 2021, PDF p. 1).
 
 **Measurement**
-- Food system profiles and dashboards bring indicators from many sectors into one picture, for example the Food Systems Dashboard (Fanzo et al., 2020, p. 244) or national and provincial profiles in Viet Nam (Huynh & Duong, 2026, PDF p. 2).
+- Food system profiles and [[Food systems metrics and dashboards|dashboards]] bring indicators from many sectors into one picture, for example the Food Systems Dashboard (Fanzo et al., 2020, p. 244) or national and provincial profiles in Viet Nam (Huynh & Duong, 2026, PDF p. 2).
 - Policy landscape analyses map existing policies against the parts of the food system, as in a four-country study of fruit and vegetable policy (Borazon et al., 2025, PDF p. 3).
 - Systems mapping tools, such as causal loop diagrams, are used to find feedback loops and entry points (R4D, 2022, PDF p. 8).
 - Integrated assessment models and life-cycle accounting are used for environmental outcomes (Ericksen et al., 2010, p. 37).

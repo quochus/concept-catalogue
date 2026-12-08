@@ -3,7 +3,7 @@ type: approach
 short: "Use of government purchasing of food, for schools, hospitals and other public services, to pursue social, economic and environmental goals such as healthy diets and markets for local smallholders."
 aliases: [public food procurement, PFP, sustainable public procurement, institutional procurement, home-grown school feeding, HGSF]
 fields: [governance and policy, value chains and markets, food systems]
-related: ["[[Incentives]]", "[[Market linkages]]", "[[Inclusive value chains]]", "[[Intermediaries]]", "[[Food environment]]", "[[Agroecology]]"]
+related: ["[[Incentives]]", "[[Market linkages]]", "[[Inclusive value chains]]", "[[Intermediaries]]", "[[Food environment]]", "[[Agroecology]]", "[[Food sovereignty]]"]
 scope: focused
 tier: full
 status: draft
@@ -24,7 +24,7 @@ Two traditions shaped the concept. In Europe, the focus was on sustainable and h
 
 In current use, public food procurement means government purchases of food for schools, hospitals, prisons and other public services, designed *"with the objective of advancing social, economic and environmental development through government purchases"* (FAO et al., 2021, PDF p. 9). Its defining feature is that procurement rules can decide *"what food will be purchased (such as local, diverse, nutritious"* and from whom (Swensson & Tartanac, 2020, PDF p. 1). Inclusive procurement is the variant aimed at specific groups such as smallholders.
 
-Definitions diverge on the main goal. Nutrition and education actors see procurement as a way to improve diets and school attendance; agricultural and rural development actors see a market for smallholders; food sovereignty movements see a way to restructure markets and support agroecology (Wittman & Blesh, 2017, p. 82). The difference matters because the goals can conflict, for example on cost, scale and food safety.
+Definitions diverge on the main goal. Nutrition and education actors see procurement as a way to improve diets and school attendance; agricultural and rural development actors see a market for smallholders; [[Food sovereignty|food sovereignty]] movements see a way to restructure markets and support agroecology (Wittman & Blesh, 2017, p. 82). The difference matters because the goals can conflict, for example on cost, scale and food safety.
 
 Public procurement needs to be kept apart from its neighbours. It is a demand-side [[Incentives]] tool used by the state. It differs from private [[Market linkages]] because the buyer is public and bound by procurement law. It shapes the [[Food environment]] of children and patients directly, and it often needs [[Intermediaries]] such as cooperatives or NGOs to connect small producers to public buyers.
 

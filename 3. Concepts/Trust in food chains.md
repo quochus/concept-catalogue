@@ -3,7 +3,7 @@ type: concept
 short: "Willingness of consumers and chain actors to rely on others for food qualities they cannot check themselves, based on beliefs about those actors' competence, care and openness."
 aliases: [consumer trust, trust in food, food trust, system trust]
 fields: [value chains and markets, consumption and nutrition, food security and safety]
-related: ["[[Credence attributes]]", "[[Sustainability certification]]", "[[Participatory guarantee systems]]", "[[Connectivity]]", "[[Market linkages]]", "[[Values-based supply chains]]"]
+related: ["[[Credence attributes]]", "[[Sustainability certification]]", "[[Participatory guarantee systems]]", "[[Connectivity]]", "[[Market linkages]]", "[[Values-based supply chains]]", "[[Alternative food networks]]"]
 scope: focused
 tier: full
 status: draft

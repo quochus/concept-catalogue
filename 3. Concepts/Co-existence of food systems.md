@@ -23,6 +23,8 @@ related:
   - "[[Traditional markets]]"
   - "[[Socio-technical regime]]"
   - "[[Niche]]"
+  - "[[Food regime]]"
+  - "[[Livestock transition]]"
 scope: focused
 tier: full
 status: draft
@@ -43,7 +45,7 @@ Two research communities then gave the idea theoretical form, for different reas
 
 In current use, co-existence means that distinct food systems, each a combination of production practices, chains, outlets, consumers and support structures, operate in the same place and period, with different logics and outcomes. In agroecology research, Dumont et al. (2020, p. 98) describe *"coexistence between two socio-technical configurations of production"* in Belgian vegetables, and note that *"they support radically different visions of sustainability"* (p. 99). In Viet Nam, Nguyen-Minh et al. (2023) analyse pork and vegetable networks as regimes, niches and niche-regimes; the latter are *"empowered niches which contribute significantly to fulfilling societal functioning"* without replacing the regime (PDF p. 2). Each network *"can only be responsible for parts of their functions"* within the wider food system (PDF p. 3). Co-existence therefore links the [[Food system typology]] to [[Food system transitions]].
 
-Definitions diverge on what co-existence implies about change. A modernisation reading treats it as a passing stage before convergence on modern systems. A transition reading treats it as the normal state of a system in transition, with niches and regimes competing, and asks whether hybrids can carry change. A pluralist reading, from critics of food regime theory, rejects the idea of one dominant logic altogether: Niederle (2018, p. 1460) criticises the regime concept *"for its structural, universalist and homogenizing bias"*, and argues *"for the coexistence of multiple and contradictory ordering processes"* (p. 1460). The divergence follows theory and also politics: whether traditional and informal systems are seen as backward, as alternatives, or as legitimate in their own right.
+Definitions diverge on what co-existence implies about change. A modernisation reading treats it as a passing stage before convergence on modern systems. A transition reading treats it as the normal state of a system in transition, with niches and regimes competing, and asks whether hybrids can carry change. A pluralist reading, from critics of [[Food regime|food regime]] theory, rejects the idea of one dominant logic altogether: Niederle (2018, p. 1460) criticises the regime concept *"for its structural, universalist and homogenizing bias"*, and argues *"for the coexistence of multiple and contradictory ordering processes"* (p. 1460). The divergence follows theory and also politics: whether traditional and informal systems are seen as backward, as alternatives, or as legitimate in their own right.
 
 The concept should be kept apart from its neighbours. Co-existence is not the same as a typology, which classifies types; co-existence is the fact that types share space and interact. It overlaps with the [[Missing middle]], which in Quoc's work names the small and medium midstream actors that persist between traditional and modern chains. And it differs from dualism, which assumes two separate sectors: co-existing systems are usually intertwined, as informal and formal economies are (Termeer et al., 2024, PDF p. 2).
 
